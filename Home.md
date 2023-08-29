@@ -27,4 +27,4 @@ Projektia varten luodaan hakemistorakenne:
 * views- hakemiston alle layouts-hakemisto
 
 Jos käytetään kirjastojen oletus määrityksiä, luodaan layouts-hakemistoon tiedosto `main.handlebars`, johon tallennetaan sivujen yhteiset ominaisuudet
-(head). Views-hakemistoon luodaan varsinaiset sivut, joiden tiedototyypiksi annetaan `.handlebars`
+(head). Views-hakemistoon luodaan varsinaiset sivut, joiden tiedototyypiksi annetaan `.handlebars`.
