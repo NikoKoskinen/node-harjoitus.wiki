@@ -21,10 +21,10 @@ Ne asennetaan heti projektin alussa:
 `npm istall express-handlebars`
 
 Projektia varten luodaan hakemistorakenne:
-* `public`-hakemisto projektin (repositorion) juuri hakemistoon
-* `public`-hakemiston alle hakemistot: `css`, `javascript`, `images` ja `icons`
-* `views`- hakemisto projektin juurihakemistoon
-* `views`- hakemiston alle `layouts`-hakemisto
+* `public` -hakemisto projektin (repositorion) juuri hakemistoon
+* `public` -hakemiston alle hakemistot: `css`, `javascript`, `images` ja `icons`
+* `views` - hakemisto projektin juurihakemistoon
+* `views` - hakemiston alle `layouts`-hakemisto
 
 Jos käytetään kirjastojen oletus määrityksiä, luodaan `layouts`-hakemistoon tiedosto `main.handlebars`, johon tallennetaan sivujen yhteiset ominaisuudet
 (head). `Views`-hakemistoon luodaan varsinaiset sivut, joiden tiedototyypiksi annetaan `.handlebars`.
